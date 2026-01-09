@@ -49,7 +49,7 @@ header {
   text-decoration: none;
   font-weight: 300;
   font-size: 1rem;
-  transition: all 1 ease 0;
+  transition: all 0.3s ease;
 }
 
 .navlist li a:hover,
@@ -126,6 +126,54 @@ header {
   margin-bottom: 3.125rem;
 }
 
+/* services */
+.section-heading {
+  text-align: center;
+}
+
+.section-heading h4 {
+  font-size: xx-large;
+  font-weight: 800;
+}
+
+.section-heading h6 {
+  color: var(--primary-color);
+}
+
+.service-item {
+  border-radius: 10px;
+  padding: 2.5rem;
+  box-shadow: 0 0 1rem rgba(0, 0, 0, 0.1);
+  margin-top: 2rem;
+  width: 95%;
+}
+
+.service-item h4 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 1.25rem;
+}
+
+.service-item p {
+  font-size: 1rem;
+  line-height: 1.5rem;
+  color: var(--primary-color);
+}
+
+.service-item i {
+  transition: all 0.5s;
+  float: right;
+  font-size: 4rem;
+  color: var(--primary-color);
+  margin-bottom: 2rem;
+  margin-right: -8%;
+}
+
+.services i:hover {
+  margin-top: 1rem;
+}
+
+
 /* responsiveness */
 @media (max-width: 990px) {
   /* hero */
@@ -168,6 +216,19 @@ header {
   /* hero */
   .divider {
     width: 12rem;
+  }
+
+  /* service */
+  .service-item {
+    width: 100%;
+    height: auto;
+    padding: 0.5rem;
+  }
+
+  .service-item i {
+    float: none;
+    margin-right: 0;
+    margin-bottom: 1rem;
   }
 }
 
