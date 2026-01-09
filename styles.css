@@ -48,10 +48,44 @@ header {
   text-decoration: none;
   font-weight: 300;
   font-size: 1rem;
-  transition: all 0.3 ease 0;
+  transition: all 1 ease 0;
 }
 
 .navlist li a:hover,
 .navlist li a.active {
   color: var(--link-color);
+}
+
+.hamburger-menu {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  /* header */
+  .logo img {
+    height: 4rem;
+  }
+
+  .navlist li a {
+    font-size: 0.8rem;
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 560px) {
+  /* Hide Navigation links */
+  .navlist {
+    display: none;
+  }
+  /* Show Hamburger menu */
+  .hamburger-menu {
+    display: block;
+    margin-left: auto;
+    margin-right: 1rem;
+    margin-top: 1rem;
+  }
+  /* Remove button styling */
+  .navbar-toggler {
+    background: transparent;
+  }
 }
